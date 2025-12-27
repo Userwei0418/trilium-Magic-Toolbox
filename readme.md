@@ -36,36 +36,84 @@ A centralized panel containing various utilities to boost your note-taking effic
 
 - **Note Management**: Merge or Split notes with ease.
   - **笔记管理**：轻松合并或拆分笔记。
+ 
+https://github.com/user-attachments/assets/428b27be-e08d-4741-ac42-f1ed15fbe5a2
+
+https://github.com/user-attachments/assets/f34fafac-2c10-4d80-a62a-b9990861f91d
+
+
 - **Smart TOC**: Generate a Table of Contents at the top of the note. Fully clickable and retains jump links even when exported to PDF.
   - **智能目录**：在头部生成笔记目录，支持点击跳转，且导出为 PDF 后跳转依然有效。
+    
+https://github.com/user-attachments/assets/51004803-788a-4f19-9936-76b74175a22b
+
+
 - **LaTeX Rendering**: Convert content wrapped in `$` symbols into renderable math formulas.
   - **公式转换**：将 `$` 包裹的内容转换成可渲染的 LaTeX 公式。
+
+https://github.com/user-attachments/assets/cd7eb350-0ede-4926-8694-2494bfd2ab2f
+
+    
 - **Format Cleaning**: Clean up formatting from pasted text (remove styles, unify fonts).
   - **格式清洗**：一键清洗粘贴文本的格式。
+
+https://github.com/user-attachments/assets/e7f1b937-e9f5-4138-9667-39be4bdffa98
+
 - **Video Widget**: Convert video links into a read-only, renderable video player mode.
   - **视频转换**：将视频链接转换成只读模式可渲染的视频卡片。
+
+
+https://github.com/user-attachments/assets/2430a129-6c6c-45a5-8ce2-af4975974aa7
+
+
 - **🤖 AI Capabilities**:
   - **AI Summary**: Generate intelligent summaries for your notes.
     - **AI 摘要**：为笔记生成智能摘要。
+
+https://github.com/user-attachments/assets/261241f1-2b3a-4be4-9d15-c4f31b56a9f6
+
   - **AI Translation**: Translate selected text while keeping the original. The translation is displayed below in gray for easy contrast.
     - **AI 翻译**：选中文本进行 AI 翻译，同时保留原文与译文，译文以灰度显示在下方。
+  
+
+https://github.com/user-attachments/assets/d16f86ad-f59c-477c-ae51-86fb4bb1d43a
+
+
+    
   - **AI Polishing**: Polish selected text to improve grammar and flow. Configurable to either append or overwrite the original text.
     - **AI 润色**：选中文本进行润色，支持配置“追加模式”或“覆盖模式”。
+  
+https://github.com/user-attachments/assets/d6be642b-41be-4656-ad55-9cc2e1389c6b
+
+
 
 ### 2. 🎙️ AI Transcription / AI 转写
 
 - Support for real-time audio recording or uploading audio files for text transcription.
 - 支持录音或上传音频文件进行文字转写。
 
+https://github.com/user-attachments/assets/9ea2ef39-461a-4b40-bf7a-814c77df0ec9
+
+
+
 ### 3. 🔖 Quick Bookmarks / 快速书签
 
 - Navigate to your most frequently used notes quickly using Trilium's native search functionality.
 - 利用原生搜索功能，实现常用笔记的快速导航。
 
+https://github.com/user-attachments/assets/bfedfe4a-b612-49c5-a4a9-80e376108ff3
+
+
+  
+
 ### 4. ⚡ Flash Thoughts / 闪念
 
 - Quickly append fleeting ideas or inspirations to today's "Daily Note" without switching contexts or leaving your current note.
 - 将灵感快速追加到“当日日记”中，而无需切换笔记，保持心流。
+
+https://github.com/user-attachments/assets/4f5d6266-912d-4242-8257-4a3f19efcc22
+
+
 
 ## 🛠️ How to Create Your Own Widget / 如何开发自定义小组件
 
@@ -138,6 +186,8 @@ if (confirmed) {
 No complex coding required. Just import the package and you are ready to go! 无需编写复杂代码，只需导入压缩包即可直接使用！
 
 ### 1. Download & Import / 下载与导入
+
+https://github.com/user-attachments/assets/2a46d417-8fd3-42a5-98ab-e71fbc50e2da
 
 1. Download the latest `Trilium_Magic_Toolbox.zip`.
    -  下载最新的 `Trilium_Magic_Toolbox.zip`。
